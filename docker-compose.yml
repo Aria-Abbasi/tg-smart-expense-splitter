@@ -1,0 +1,32 @@
+services:
+  bot:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: tg-smart-expense-splitter:latest
+    env_file:
+      - .env
+    environment:
+      DATABASE_PATH: /data/expenses.db
+      EXPORT_DIR: /data/exports
+      HEARTBEAT_PATH: /data/heartbeat.json
+      SCHEDULER_ENABLED: "true"
+    volumes:
+      - expense-data:/data
+    restart: unless-stopped
+    stop_grace_period: 30s
+    healthcheck:
+      test: ["CMD", "python", "-m", "bot.health"]
+      interval: 60s
+      timeout: 10s
+      start_period: 30s
+      retries: 3
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+volumes:
+  expense-data:
+    driver: local
