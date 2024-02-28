@@ -1,0 +1,6 @@
+Taco Stand
+Date: 2024-02-20
+2 x Taco   8.00
+Water      2.00
+Subtotal  10.00
+Total     10.00

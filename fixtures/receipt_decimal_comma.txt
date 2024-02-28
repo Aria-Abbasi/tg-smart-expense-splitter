@@ -1,0 +1,8 @@
+Café Milano
+Date: 17/02/2024
+1 x Espresso     2,50
+2 x Cornetto     5,00
+Subtotal         7,50
+IVA              0,75
+Tip              1,00
+Totale           9,25

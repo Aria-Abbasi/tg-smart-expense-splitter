@@ -1,0 +1,7 @@
+Corner Store
+Date: 2024-02-03
+Milk      3.50
+Bread     2.25
+Subtotal  5.75
+Tax       0.50
+Total     6.50

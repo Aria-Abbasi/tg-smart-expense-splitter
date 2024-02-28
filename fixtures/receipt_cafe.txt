@@ -1,0 +1,10 @@
+Blue Bottle Coffee
+123 Main Street
+Date: 2024-02-14
+2 x Latte            9.00
+Croissant            4.25
+Avocado Toast       11.50
+Subtotal            24.75
+Tax                  2.23
+Tip                  4.00
+Total               30.98
